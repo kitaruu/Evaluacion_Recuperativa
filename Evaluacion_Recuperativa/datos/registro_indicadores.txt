@@ -1,0 +1,98 @@
+2026-12-10 21:55:06 WARN  NativeCodeLoader:62 - Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+2026-12-10 21:55:06 INFO  SparkContext:54 - Running Spark version 2.4.0
+2026-12-10 21:55:06 INFO  SparkContext:54 - Submitted application: Recuperativa4_Indicadores
+2026-12-10 21:55:06 INFO  SecurityManager:54 - Changing view acls to: root
+2026-12-10 21:55:06 INFO  SecurityManager:54 - Changing modify acls to: root
+2026-12-10 21:55:06 INFO  SecurityManager:54 - Changing view acls groups to: 
+2026-12-10 21:55:06 INFO  SecurityManager:54 - Changing modify acls groups to: 
+2026-12-10 21:55:06 INFO  SecurityManager:54 - SecurityManager: authentication disabled; ui acls disabled; users  with view permissions: Set(root); groups with view permissions: Set(); users  with modify permissions: Set(root); groups with modify permissions: Set()
+2026-12-10 21:55:07 INFO  Utils:54 - Successfully started service 'sparkDriver' on port 43261.
+2026-12-10 21:55:07 INFO  SparkEnv:54 - Registering MapOutputTracker
+2026-12-10 21:55:07 INFO  SparkEnv:54 - Registering BlockManagerMaster
+2026-12-10 21:55:07 INFO  BlockManagerMasterEndpoint:54 - Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+2026-12-10 21:55:07 INFO  BlockManagerMasterEndpoint:54 - BlockManagerMasterEndpoint up
+2026-12-10 21:55:07 INFO  DiskBlockManager:54 - Created local directory at /tmp/blockmgr-ddcc1036-9730-4414-9f12-24ff2be4232d
+2026-12-10 21:55:07 INFO  MemoryStore:54 - MemoryStore started with capacity 366.3 MB
+2026-12-10 21:55:07 INFO  SparkEnv:54 - Registering OutputCommitCoordinator
+2026-12-10 21:55:07 INFO  log:192 - Logging initialized @2360ms
+2026-12-10 21:55:07 INFO  Server:351 - jetty-9.3.z-SNAPSHOT, build timestamp: unknown, git hash: unknown
+2026-12-10 21:55:07 INFO  Server:419 - Started @2450ms
+2026-12-10 21:55:07 INFO  AbstractConnector:278 - Started ServerConnector@6ec6ddbe{HTTP/1.1,[http/1.1]}{0.0.0.0:4040}
+2026-12-10 21:55:07 INFO  Utils:54 - Successfully started service 'SparkUI' on port 4040.
+2026-12-10 21:55:07 INFO  ContextHandler:781 - Started o.s.j.s.ServletContextHandler@2b2e142f{/jobs,null,AVAILABLE,@Spark}
+2026-12-10 21:55:07 INFO  ContextHandler:781 - Started o.s.j.s.ServletContextHandler@74bca26f{/jobs/json,null,AVAILABLE,@Spark}
+2026-12-10 21:55:07 INFO  ContextHandler:781 - Started o.s.j.s.ServletContextHandler@76055ff3{/jobs/job,null,AVAILABLE,@Spark}
+2026-12-10 21:55:07 INFO  ContextHandler:781 - Started o.s.j.s.ServletContextHandler@3f6a41ee{/jobs/job/json,null,AVAILABLE,@Spark}
+2026-12-10 21:55:07 INFO  ContextHandler:781 - Started o.s.j.s.ServletContextHandler@2e5433b6{/stages,null,AVAILABLE,@Spark}
+2026-12-10 21:55:07 INFO  ContextHandler:781 - Started o.s.j.s.ServletContextHandler@72721b48{/stages/json,null,AVAILABLE,@Spark}
+2026-12-10 21:55:07 INFO  ContextHandler:781 - Started o.s.j.s.ServletContextHandler@2b635e48{/stages/stage,null,AVAILABLE,@Spark}
+2026-12-10 21:55:07 INFO  ContextHandler:781 - Started o.s.j.s.ServletContextHandler@2be7b725{/stages/stage/json,null,AVAILABLE,@Spark}
+2026-12-10 21:55:07 INFO  ContextHandler:781 - Started o.s.j.s.ServletContextHandler@1a472d0f{/stages/pool,null,AVAILABLE,@Spark}
+2026-12-10 21:55:07 INFO  ContextHandler:781 - Started o.s.j.s.ServletContextHandler@44dfd6b{/stages/pool/json,null,AVAILABLE,@Spark}
+2026-12-10 21:55:07 INFO  ContextHandler:781 - Started o.s.j.s.ServletContextHandler@27ab7db4{/storage,null,AVAILABLE,@Spark}
+2026-12-10 21:55:07 INFO  ContextHandler:781 - Started o.s.j.s.ServletContextHandler@3163a8fb{/storage/json,null,AVAILABLE,@Spark}
+2026-12-10 21:55:07 INFO  ContextHandler:781 - Started o.s.j.s.ServletContextHandler@12efd48d{/storage/rdd,null,AVAILABLE,@Spark}
+2026-12-10 21:55:07 INFO  ContextHandler:781 - Started o.s.j.s.ServletContextHandler@79a2c51e{/storage/rdd/json,null,AVAILABLE,@Spark}
+2026-12-10 21:55:07 INFO  ContextHandler:781 - Started o.s.j.s.ServletContextHandler@5185143{/environment,null,AVAILABLE,@Spark}
+2026-12-10 21:55:07 INFO  ContextHandler:781 - Started o.s.j.s.ServletContextHandler@2910156b{/environment/json,null,AVAILABLE,@Spark}
+2026-12-10 21:55:07 INFO  ContextHandler:781 - Started o.s.j.s.ServletContextHandler@45b7f778{/executors,null,AVAILABLE,@Spark}
+2026-12-10 21:55:07 INFO  ContextHandler:781 - Started o.s.j.s.ServletContextHandler@2a5240e5{/executors/json,null,AVAILABLE,@Spark}
+2026-12-10 21:55:07 INFO  ContextHandler:781 - Started o.s.j.s.ServletContextHandler@6d879ea5{/executors/threadDump,null,AVAILABLE,@Spark}
+2026-12-10 21:55:07 INFO  ContextHandler:781 - Started o.s.j.s.ServletContextHandler@44156533{/executors/threadDump/json,null,AVAILABLE,@Spark}
+2026-12-10 21:55:07 INFO  ContextHandler:781 - Started o.s.j.s.ServletContextHandler@3ee356fe{/static,null,AVAILABLE,@Spark}
+2026-12-10 21:55:07 INFO  ContextHandler:781 - Started o.s.j.s.ServletContextHandler@6ff98124{/,null,AVAILABLE,@Spark}
+2026-12-10 21:55:07 INFO  ContextHandler:781 - Started o.s.j.s.ServletContextHandler@6e3c4518{/api,null,AVAILABLE,@Spark}
+2026-12-10 21:55:07 INFO  ContextHandler:781 - Started o.s.j.s.ServletContextHandler@213de7d2{/jobs/job/kill,null,AVAILABLE,@Spark}
+2026-12-10 21:55:07 INFO  ContextHandler:781 - Started o.s.j.s.ServletContextHandler@7909d3d2{/stages/stage/kill,null,AVAILABLE,@Spark}
+2026-12-10 21:55:07 INFO  SparkUI:54 - Bound SparkUI to 0.0.0.0, and started at http://6c10779a1fa2:4040
+2026-12-10 21:55:07 INFO  Executor:54 - Starting executor ID driver on host localhost
+2026-12-10 21:55:07 INFO  Utils:54 - Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 38845.
+2026-12-10 21:55:07 INFO  NettyBlockTransferService:54 - Server created on 6c10779a1fa2:38845
+2026-12-10 21:55:07 INFO  BlockManager:54 - Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+2026-12-10 21:55:07 INFO  BlockManagerMaster:54 - Registering BlockManager BlockManagerId(driver, 6c10779a1fa2, 38845, None)
+2026-12-10 21:55:07 INFO  BlockManagerMasterEndpoint:54 - Registering block manager 6c10779a1fa2:38845 with 366.3 MB RAM, BlockManagerId(driver, 6c10779a1fa2, 38845, None)
+2026-12-10 21:55:07 INFO  BlockManagerMaster:54 - Registered BlockManager BlockManagerId(driver, 6c10779a1fa2, 38845, None)
+2026-12-10 21:55:07 INFO  BlockManager:54 - Initialized BlockManager: BlockManagerId(driver, 6c10779a1fa2, 38845, None)
+2026-12-10 21:55:08 INFO  ContextHandler:781 - Started o.s.j.s.ServletContextHandler@4249be1c{/metrics/json,null,AVAILABLE,@Spark}
+2026-12-10 21:55:08 INFO  SharedState:54 - Setting hive.metastore.warehouse.dir ('null') to the value of spark.sql.warehouse.dir ('file:/spark-warehouse').
+2026-12-10 21:55:08 INFO  SharedState:54 - Warehouse path is 'file:/spark-warehouse'.
+2026-12-10 21:55:08 INFO  ContextHandler:781 - Started o.s.j.s.ServletContextHandler@23dfe1f7{/SQL,null,AVAILABLE,@Spark}
+2026-12-10 21:55:08 INFO  ContextHandler:781 - Started o.s.j.s.ServletContextHandler@5871c778{/SQL/json,null,AVAILABLE,@Spark}
+2026-12-10 21:55:08 INFO  ContextHandler:781 - Started o.s.j.s.ServletContextHandler@7fee9af4{/SQL/execution,null,AVAILABLE,@Spark}
+2026-12-10 21:55:08 INFO  ContextHandler:781 - Started o.s.j.s.ServletContextHandler@70a246fb{/SQL/execution/json,null,AVAILABLE,@Spark}
+2026-12-10 21:55:08 INFO  ContextHandler:781 - Started o.s.j.s.ServletContextHandler@61ac694f{/static/sql,null,AVAILABLE,@Spark}
+2026-12-10 21:55:08 INFO  StateStoreCoordinatorRef:54 - Registered StateStoreCoordinator endpoint
+=== ESTRUCTURA ===
+root
+ |-- alt_baro: string (nullable = true)
+ |-- altitud_ft: double (nullable = true)
+ |-- flight: string (nullable = true)
+ |-- gs: double (nullable = true)
+ |-- hex: string (nullable = true)
+ |-- lat: double (nullable = true)
+ |-- lon: double (nullable = true)
+ |-- now: long (nullable = true)
+ |-- rango_altitud: string (nullable = true)
+ |-- velocidad_nudos: double (nullable = true)
+
+('Total observaciones:', 116)
+=== I1: OBSERVACIONES POR ALTITUD ===
++-------------+----------------------+
+|rango_altitud|cantidad_observaciones|
++-------------+----------------------+
+|alta         |69                    |
+|baja         |7                     |
+|media        |37                    |
++-------------+----------------------+
+
+=== I2: VELOCIDAD PROMEDIO ===
++-------------+-----------------------+------------------------+
+|rango_altitud|observaciones_velocidad|velocidad_promedio_nudos|
++-------------+-----------------------+------------------------+
+|alta         |66                     |426.0500000000002       |
+|baja         |7                      |217.34285714285716      |
+|media        |37                     |400.00810810810816      |
++-------------+-----------------------+------------------------+
+
+('Total I1:', 113)
+INDICADORES EXPORTADOS

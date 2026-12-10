@@ -1,0 +1,33 @@
+Consulta: 1 | Aeronaves: 4 | Total: 4 | now: 1796938962003
+Consulta: 2 | Aeronaves: 4 | Total: 8 | now: 1796938973004
+Consulta: 3 | Aeronaves: 4 | Total: 12 | now: 1796938984243
+Consulta: 4 | Aeronaves: 4 | Total: 16 | now: 1796938995021
+Consulta: 5 | Aeronaves: 4 | Total: 20 | now: 1796939006000
+Consulta: 6 | Aeronaves: 4 | Total: 24 | now: 1796939016500
+Consulta: 7 | Aeronaves: 4 | Total: 28 | now: 1796939027002
+Consulta: 8 | Aeronaves: 4 | Total: 32 | now: 1796939038000
+Consulta: 9 | Aeronaves: 4 | Total: 36 | now: 1796939051217
+Consulta: 10 | Aeronaves: 4 | Total: 40 | now: 1796939062503
+Consulta: 11 | Aeronaves: 4 | Total: 44 | now: 1796939072017
+Consulta: 12 | Aeronaves: 4 | Total: 48 | now: 1796939083003
+Consulta: 13 | Aeronaves: 4 | Total: 52 | now: 1796939093500
+Consulta: 14 | Aeronaves: 4 | Total: 56 | now: 1796939113002
+Consulta: 15 | Aeronaves: 4 | Total: 60 | now: 1796939123463
+Consulta: 16 | Aeronaves: 4 | Total: 64 | now: 1796939134500
+Consulta: 17 | Aeronaves: 4 | Total: 68 | now: 1796939145001
+Consulta: 18 | Aeronaves: 4 | Total: 72 | now: 1796939155501
+Consulta: 19 | Aeronaves: 4 | Total: 76 | now: 1796939170009
+Consulta: 20 | Aeronaves: 4 | Total: 80 | now: 1796939180500
+Consulta: 21 | Aeronaves: 3 | Total: 83 | now: 1796939190526
+Consulta: 22 | Aeronaves: 3 | Total: 86 | now: 1796939201001
+Consulta: 23 | Aeronaves: 3 | Total: 89 | now: 1796939211501
+Consulta: 24 | Aeronaves: 4 | Total: 93 | now: 1796939228501
+Consulta: 25 | Aeronaves: 4 | Total: 97 | now: 1796939239001
+Consulta: 26 | Aeronaves: 4 | Total: 101 | now: 1796939249002
+Consulta: 27 | Aeronaves: 4 | Total: 105 | now: 1796939262001
+Consulta: 28 | Aeronaves: 4 | Total: 109 | now: 1796939272224
+Consulta: 29 | Aeronaves: 3 | Total: 112 | now: 1796939284000
+Consulta: 30 | Aeronaves: 4 | Total: 116 | now: 1796939294501
+Consultas realizadas: 30
+Total de observaciones: 116
+Archivo: /root/Hadoop/Evaluacion_Recuperativa/datos/observaciones_scl.jsonl
